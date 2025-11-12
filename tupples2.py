@@ -1,0 +1,7 @@
+name,age,year,school,city,placeofbirth=("Aanika","13","9","Newstead Wood Grammar","London","Wales")
+print(name)
+print(age)
+print(year)
+print(school)
+print(city)
+print(placeofbirth)
